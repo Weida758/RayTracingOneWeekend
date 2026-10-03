@@ -1,3 +1,3 @@
 # RayTracingOneWeekend
 
-This project follows the Raytracing in One Weekend book at: [https://raytracing.github.io/]
+This project follows the Raytracing in One Weekend book at: (Book website)[https://raytracing.github.io/]
